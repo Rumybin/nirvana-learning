@@ -1,0 +1,11 @@
+id,name,department,module,status,started,finished,questions,answered,right_first_try,score_percent,needed_more_tries,cards_known,cards,action_step
+sample-01,Sample member 01,oGV,Talent Analytics: PDP and KPI setting,Finished,2026-12-15 19:01,2026-12-15 19:21,8,8,6,75,Q1 Q4,16,16,Call 10 leads who stopped replying | They signed up but never applied | 3 leads booked for an O2O
+sample-02,Sample member 02,oGV,Talent Analytics: PDP and KPI setting,Finished,2026-12-16 19:02,2026-12-16 19:22,8,8,5,62,Q1 Q3 Q8,9,16,
+sample-03,Sample member 03,oGV,Talent Analytics: PDP and KPI setting,In progress,2026-12-17 19:03,,8,3,2,25,Q1,0,16,
+sample-04,Sample member 04,iGV,Talent Analytics: PDP and KPI setting,Finished,2026-12-18 19:04,2026-12-18 19:24,8,8,7,88,Q4,16,16,Draft the partner LoA | The project cannot open without it | 2 LoAs approved
+sample-05,Sample member 05,iGV,Talent Analytics: PDP and KPI setting,Finished,2026-12-19 19:05,2026-12-19 19:25,8,8,5,62,Q1 Q2 Q4,12,16,
+sample-06,Sample member 06,BM/OPS,Talent Analytics: PDP and KPI setting,Finished,2026-12-14 19:06,2026-12-14 19:26,8,8,8,100,,16,16,Test two captions | Reach dropped last month | 1 caption above 5% engagement
+sample-07,Sample member 07,BM/OPS,Talent Analytics: PDP and KPI setting,In progress,2026-12-15 19:07,,8,6,4,50,Q4 Q7,0,16,
+sample-08,Sample member 08,EwA,Talent Analytics: PDP and KPI setting,Finished,2026-12-16 19:08,2026-12-16 19:28,8,8,6,75,Q1 Q8,14,16,
+sample-09,Sample member 09,TIM,Talent Analytics: PDP and KPI setting,Finished,2026-12-17 19:09,2026-12-17 19:29,8,8,7,88,Q4,16,16,Clean the attendance tracker | March had empty notes | 0 empty cells before the 5th
+sample-10,Sample member 10,FGL,Talent Analytics: PDP and KPI setting,Finished,2026-12-18 19:00,2026-12-18 19:20,8,8,5,62,Q1 Q4 Q6,7,16,

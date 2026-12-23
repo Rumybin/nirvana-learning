@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#a80029">
+  <title>Build a module · Nirvana Learning</title>
+  <link rel="icon" href="img/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/tools.css">
+  <script src="vendor/read-excel-file.min.js" defer></script>
+  <script type="module" src="js/build.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="wordmark" href="./">Nirvana Learning</a>
+    <a href="team.html">Team progress</a>
+  </header>
+
+  <main class="tool">
+    <div class="tool-intro">
+      <h1>Build a module</h1>
+      <p>Bring one spreadsheet and one video. You choose where the video stops.</p>
+    </div>
+
+    <form class="sheet step source">
+      <span class="numeral">I</span>
+      <h2>Questions and cards</h2>
+      <label class="field">Google Sheets link
+        <input name="link" type="url" placeholder="https://docs.google.com/spreadsheets/d/…">
+      </label>
+      <div class="step-actions">
+        <button class="button">Read the sheet</button>
+        <label class="link">or choose an .xlsx file
+          <input class="visually-hidden" type="file" accept=".xlsx">
+        </label>
+      </div>
+      <p class="message" role="status"></p>
+    </form>
+
+    <section class="sheet step details">
+      <span class="numeral">II</span>
+      <h2>Title and video</h2>
+      <label class="field">Module title
+        <input name="title" maxlength="80">
+      </label>
+      <div class="step-actions">
+        <label class="button">Choose a video
+          <input class="visually-hidden" type="file" accept="video/*">
+        </label>
+      </div>
+      <p class="message" role="status"></p>
+    </section>
+
+    <section class="sheet step placing" hidden>
+      <span class="numeral">III</span>
+      <h2>Where should each question appear?</h2>
+      <p>Pause the video at the right moment, then press the button next to the question. Questions without a time are asked at the end.</p>
+      <div class="placing-grid">
+        <video controls playsinline></video>
+        <ol class="question-list"></ol>
+      </div>
+      <p class="level-count" role="status"></p>
+      <div class="step-actions">
+        <button class="button" type="button" data-action="preview">Preview the module</button>
+        <button class="button is-silver" type="button" data-action="download">Download the module file</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>MB/TL 2027 challenge by Muhammad Bintang Jalaluddin Rumy. This is an applicant's work, not an official AIESEC in Surabaya site.</p>
+  </footer>
+
+  <template id="question-row">
+    <li>
+      <p></p>
+      <button class="place" type="button"></button>
+      <label>Level
+        <select>
+          <option>Remember</option>
+          <option>Understand</option>
+          <option>Apply</option>
+          <option>Analyse</option>
+        </select>
+      </label>
+    </li>
+  </template>
+</body>
+</html>

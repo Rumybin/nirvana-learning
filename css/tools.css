@@ -1,0 +1,263 @@
+.tool {
+  display: grid;
+  gap: 1.25rem;
+  align-content: start;
+  width: min(100% - 2rem, 62rem);
+}
+
+.tool-intro {
+  display: grid;
+  gap: 0.5rem;
+  max-width: 38rem;
+  padding: 1.25rem 0 0.5rem;
+}
+
+.tool-intro h1 {
+  font-size: clamp(1.75rem, 7vw, 2.75rem);
+}
+
+.tool h2 {
+  font-size: 1.25rem;
+}
+
+.message:empty {
+  display: none;
+}
+
+.drop {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1.25rem;
+  padding: 1.25rem;
+}
+
+.drop .link {
+  color: var(--red);
+}
+
+label.button:focus-within,
+label.link:focus-within {
+  outline: 3px solid var(--crimson);
+  outline-offset: 3px;
+}
+
+/* Team progress */
+
+.report {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.figures {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr));
+  gap: 1rem;
+  margin: 0;
+  padding: 1.25rem;
+}
+
+.figures dt {
+  color: var(--ink-soft);
+}
+
+.figures dd {
+  margin: 0;
+  color: var(--red);
+  font: 800 2rem/1.15 Raleway, sans-serif;
+  font-variant-numeric: lining-nums;
+}
+
+.missed-questions,
+.members {
+  padding: 1.25rem;
+}
+
+.missed-questions ol {
+  display: grid;
+  gap: 0.875rem;
+  margin-top: 1rem;
+}
+
+.missed-questions li {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.375rem 1rem;
+}
+
+.missed-questions li::after {
+  content: '';
+  grid-column: 1 / -1;
+  height: 0.5rem;
+  border-radius: 1rem;
+  background: linear-gradient(90deg, var(--red) calc(var(--share) * 100%), var(--silver) calc(var(--share) * 100%));
+}
+
+.members-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.members table {
+  width: 100%;
+  margin-top: 0.75rem;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+
+.members th,
+.members td {
+  padding: 0.625rem 0.75rem 0.625rem 0;
+  border-bottom: 1px solid var(--silver);
+  text-align: left;
+  vertical-align: top;
+}
+
+.members th {
+  color: var(--ink-soft);
+  font-weight: 400;
+}
+
+.members td:first-child {
+  font-weight: 700;
+}
+
+.members .is-open td:nth-child(3) {
+  color: var(--red);
+  font-weight: 700;
+}
+
+@media (max-width: 45rem) {
+  .members thead {
+    display: none;
+  }
+
+  .members tr {
+    display: grid;
+    gap: 0.125rem;
+    padding: 0.875rem 0;
+    border-bottom: 1px solid var(--silver);
+  }
+
+  .members td {
+    display: grid;
+    grid-template-columns: 7rem 1fr;
+    padding: 0;
+    border: 0;
+  }
+
+  .members td::before {
+    content: attr(data-label);
+    color: var(--ink-soft);
+    font-weight: 400;
+  }
+
+  .members td:first-child {
+    display: block;
+    font-size: 1.0625rem;
+  }
+
+  .members td:first-child::before {
+    content: none;
+  }
+}
+
+/* Module builder */
+
+.step {
+  display: grid;
+  grid-template-columns: 2.5rem 1fr;
+  gap: 0.875rem;
+  align-items: center;
+  padding: 1.25rem;
+}
+
+.step > :not(.numeral, h2) {
+  grid-column: 1 / -1;
+}
+
+.step-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1.25rem;
+}
+
+label.link {
+  display: inline-flex;
+  align-items: center;
+  color: var(--red);
+}
+
+.step .message {
+  font-weight: 700;
+}
+
+.placing-grid {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.placing video {
+  width: 100%;
+  border-radius: 1rem;
+  background: var(--maroon-deep);
+}
+
+.question-list {
+  display: grid;
+}
+
+.question-list li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1rem;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid var(--silver);
+}
+
+.question-list p {
+  flex: 1 0 100%;
+}
+
+.place {
+  min-height: 2.75rem;
+  padding: 0 1rem;
+  border: 1.5px solid var(--red);
+  border-radius: 2rem;
+  background: none;
+  color: var(--red);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  cursor: pointer;
+}
+
+.place.is-placed {
+  background: var(--red);
+  color: #fff;
+}
+
+.question-list select {
+  min-height: 2.75rem;
+  margin-left: 0.375rem;
+  padding: 0 0.5rem;
+  border: 1px solid #9b8088;
+  border-radius: 0.75rem;
+  background: #fff;
+}
+
+@media (min-width: 56rem) {
+  .placing-grid {
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+  }
+
+  .placing video {
+    position: sticky;
+    top: 1rem;
+  }
+}

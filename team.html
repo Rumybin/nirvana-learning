@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#a80029">
+  <title>Team progress · Nirvana Learning</title>
+  <link rel="icon" href="img/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/tools.css">
+  <script type="module" src="js/team.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="wordmark" href="./">Nirvana Learning</a>
+    <a href="build.html">Build a module</a>
+  </header>
+
+  <main class="tool">
+    <div class="tool-intro">
+      <h1>Who finished, and what they missed</h1>
+      <p>Add the CSV files your members downloaded. Everything is read on this device and nothing is uploaded.</p>
+    </div>
+
+    <div class="sheet drop">
+      <label class="button">Add CSV files
+        <input class="visually-hidden" type="file" accept=".csv,text/csv" multiple>
+      </label>
+      <button class="link" type="button" data-action="sample">Try it with sample data</button>
+      <p class="message" role="status"></p>
+    </div>
+
+    <div class="report" hidden>
+      <dl class="figures sheet">
+        <div><dt>Finished</dt><dd data-figure="finished"></dd></div>
+        <div><dt>Average first-try score</dt><dd data-figure="score"></dd></div>
+        <div><dt>Action steps written</dt><dd data-figure="steps"></dd></div>
+      </dl>
+
+      <section class="sheet missed-questions">
+        <h2>Explain these again</h2>
+        <p>Questions that took members more than one try.</p>
+        <ol></ol>
+      </section>
+
+      <section class="sheet members">
+        <div class="members-head">
+          <h2>Members</h2>
+          <button class="button" type="button" data-action="download">Download one CSV</button>
+        </div>
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Name</th>
+              <th scope="col">Department</th>
+              <th scope="col">Status</th>
+              <th scope="col">Score</th>
+              <th scope="col">Cards known</th>
+              <th scope="col">Action step</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>MB/TL 2027 challenge by Muhammad Bintang Jalaluddin Rumy. This is an applicant's work, not an official AIESEC in Surabaya site.</p>
+  </footer>
+</body>
+</html>
