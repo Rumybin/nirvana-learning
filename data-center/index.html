@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#a80029">
+  <title>Monthly decision board · sample data</title>
+  <link rel="icon" href="../img/icon.svg" type="image/svg+xml">
+  <link rel="preload" href="sample.json" as="fetch" crossorigin>
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/board.css">
+  <script type="module" src="board.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <span class="wordmark">Monthly decision board</span>
+    <a href="../">Learning module</a>
+  </header>
+
+  <main>
+    <div class="board-head">
+      <div>
+        <h1>One problem, one action, for every department</h1>
+        <p>Sample data. No real member, score, or department result appears here.</p>
+      </div>
+      <fieldset class="months">
+        <legend class="visually-hidden">Month</legend>
+      </fieldset>
+    </div>
+
+    <section class="cycle" aria-label="HR Tools submission dates">
+      <ol>
+        <li><span class="numeral">28</span>Early bird</li>
+        <li><span class="numeral">2</span>Revision list</li>
+        <li><span class="numeral">5</span>Revisions in</li>
+        <li><span class="numeral">8</span>Final</li>
+      </ol>
+      <p></p>
+    </section>
+
+    <dl class="figures sheet">
+      <div><dt>Departments with complete HR Tools</dt><dd data-figure="ready"></dd></div>
+      <div><dt>Members low two months in a row</dt><dd data-figure="low"></dd></div>
+      <div><dt>Actions finished from last month</dt><dd data-figure="finished"></dd></div>
+    </dl>
+
+    <section class="sheet board">
+      <div class="board-title">
+        <h2>Decisions</h2>
+        <button class="button" type="button" data-action="copy">Copy for the group chat</button>
+      </div>
+      <div class="columns" aria-hidden="true">
+        <span>Department</span><span>Target this month</span><span>Decision</span><span>Last month's action</span>
+      </div>
+      <div class="departments"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>MB/TL 2027 proposal by Muhammad Bintang Jalaluddin Rumy. This is an applicant's work, not an official AIESEC in Surabaya site.</p>
+  </footer>
+
+  <template id="department-template">
+    <details class="department">
+      <summary>
+        <span class="department-name"><b></b><span class="flags"></span></span>
+        <span class="kpi"><b></b><span class="kpi-label"></span><span class="bar"></span></span>
+        <span class="decision"><b></b><span class="decision-action"></span><span class="decision-owner"></span></span>
+        <span class="last"></span>
+      </summary>
+      <div class="evidence">
+        <section>
+          <h3>Why this problem</h3>
+          <ol class="trend"></ol>
+          <p class="note"></p>
+        </section>
+        <section>
+          <h3>HR Tools</h3>
+          <ul class="tools"></ul>
+        </section>
+        <section>
+          <h3>Members to talk to</h3>
+          <ul class="low"></ul>
+          <p class="note"></p>
+        </section>
+      </div>
+    </details>
+  </template>
+
+  <svg hidden>
+    <symbol id="icon-check" viewBox="0 0 24 24"><path stroke-width="3" d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+    <symbol id="icon-gap" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7.5" stroke-width="2.5" stroke-dasharray="4 3.85"/></symbol>
+  </svg>
+</body>
+</html>

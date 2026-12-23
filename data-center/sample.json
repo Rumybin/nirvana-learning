@@ -1,0 +1,565 @@
+{
+ "months": [
+  "January 2027",
+  "February 2027",
+  "March 2027"
+ ],
+ "today": [
+  "2027-01-24",
+  "2027-02-24",
+  "2027-03-24"
+ ],
+ "earlyBird": [
+  "2027-01-28",
+  "2027-02-28",
+  "2027-03-28"
+ ],
+ "tools": [
+  "PDP",
+  "PGS",
+  "MX Standard",
+  "Monthly Report",
+  "HRIS"
+ ],
+ "departments": [
+  {
+   "name": "oGV",
+   "size": 14,
+   "kpi": {
+    "label": "Approvals",
+    "target": 10,
+    "values": [
+     5,
+     6,
+     9
+    ]
+   },
+   "missing": [
+    {},
+    {
+     "PDP": 2
+    },
+    {
+     "PGS": 2
+    }
+   ],
+   "members": [
+    {
+     "code": "oGV-03",
+     "scores": [
+      80,
+      62,
+      58
+     ]
+    },
+    {
+     "code": "oGV-08",
+     "scores": [
+      60,
+      71,
+      76
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "problem": "Leads go quiet after they sign up",
+     "action": "Call every new lead within 24 hours",
+     "output": "30 leads called",
+     "owner": "oGV CA",
+     "due": "14 February",
+     "finished": true,
+     "effect": "Approvals went from 5 to 6"
+    },
+    {
+     "problem": "Applicants wait too long for an interview",
+     "action": "Open two fixed interview evenings a week",
+     "output": "16 slots used",
+     "owner": "oGV IR",
+     "due": "14 March",
+     "finished": true,
+     "effect": "Approvals went from 6 to 9"
+    },
+    {
+     "problem": "EPs drop out while they prepare documents",
+     "action": "Send one document checklist on approval day",
+     "output": "9 EPs with complete documents",
+     "owner": "oGV CRQA",
+     "due": "14 April"
+    }
+   ]
+  },
+  {
+   "name": "iGV",
+   "size": 16,
+   "kpi": {
+    "label": "Approvals",
+    "target": 14,
+    "values": [
+     11,
+     9,
+     8
+    ]
+   },
+   "missing": [
+    {},
+    {
+     "PDP": 5,
+     "PGS": 2
+    },
+    {
+     "PDP": 4,
+     "MX Standard": 1
+    }
+   ],
+   "members": [
+    {
+     "code": "iGV-07",
+     "scores": [
+      64,
+      61,
+      55
+     ]
+    },
+    {
+     "code": "iGV-11",
+     "scores": [
+      81,
+      63,
+      60
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "problem": "Partners sign late, so projects open late",
+     "action": "Send the LoA draft together with the first proposal",
+     "output": "3 LoAs signed",
+     "owner": "iGV Partnership",
+     "due": "14 February",
+     "finished": false,
+     "effect": "Only 1 of 3 was signed"
+    },
+    {
+     "problem": "Two projects still have no signed LoA",
+     "action": "Clear drafts with FGL in 30 minutes every week",
+     "output": "2 LoAs signed",
+     "owner": "iGV Partnership",
+     "due": "14 March",
+     "finished": true,
+     "effect": "Both projects opened in March"
+    },
+    {
+     "problem": "Accepted applicants wait more than 7 days for approval",
+     "action": "Give every accepted applicant one QCX contact",
+     "output": "10 approvals within 7 days",
+     "owner": "iGV QCX",
+     "due": "14 April"
+    }
+   ]
+  },
+  {
+   "name": "oGTa/e",
+   "size": 8,
+   "kpi": {
+    "label": "Approvals",
+    "target": 1,
+    "values": [
+     0,
+     1,
+     1
+    ]
+   },
+   "missing": [
+    {},
+    {},
+    {}
+   ],
+   "members": [
+    {
+     "code": "oGT-02",
+     "scores": [
+      68,
+      74,
+      79
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "problem": "Few partners match our candidates",
+     "action": "List 30 partners by field",
+     "output": "30 partners listed",
+     "owner": "oGTa/e IR",
+     "due": "14 February",
+     "finished": true,
+     "effect": "First approval came in February"
+    },
+    {
+     "problem": "Candidates wait three days for a first reply",
+     "action": "Reply within 3 hours on weekdays",
+     "output": "90% answered in time",
+     "owner": "oGTa/e QCX",
+     "due": "14 March",
+     "finished": true,
+     "effect": "Reply time fell to 5 hours"
+    },
+    {
+     "problem": "Candidates go to interviews without practice",
+     "action": "Book one mock interview per candidate",
+     "output": "4 mock interviews",
+     "owner": "oGTa/e QCX",
+     "due": "14 April"
+    }
+   ]
+  },
+  {
+   "name": "BM/OPS",
+   "size": 18,
+   "kpi": {
+    "label": "Sign-ups from content",
+    "target": 90,
+    "values": [
+     62,
+     71,
+     96
+    ]
+   },
+   "missing": [
+    {},
+    {
+     "PDP": 1
+    },
+    {
+     "PDP": 1
+    }
+   ],
+   "members": [
+    {
+     "code": "BM-09",
+     "scores": [
+      58,
+      72,
+      80
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "problem": "Posts reach people outside our age group",
+     "action": "Test two student captions a week",
+     "output": "8 captions tested",
+     "owner": "BM/OPS oGV Marketing",
+     "due": "14 February",
+     "finished": true,
+     "effect": "Sign-ups went from 62 to 71"
+    },
+    {
+     "problem": "Campaign links point to closed forms",
+     "action": "Check every link on Monday",
+     "output": "No closed links",
+     "owner": "BM/OPS SEO",
+     "due": "14 March",
+     "finished": true,
+     "effect": "Sign-ups went from 71 to 96"
+    },
+    {
+     "problem": "Design requests arrive without a brief",
+     "action": "Take requests through one form only",
+     "output": "Every April request in the form",
+     "owner": "BM/OPS Production",
+     "due": "14 April"
+    }
+   ]
+  },
+  {
+   "name": "EwA",
+   "size": 12,
+   "kpi": {
+    "label": "Delegates",
+    "target": 40,
+    "values": [
+     28,
+     35,
+     33
+    ]
+   },
+   "missing": [
+    {},
+    {
+     "MX Standard": 2
+    },
+    {
+     "PDP": 3,
+     "HRIS": 1
+    }
+   ],
+   "members": [
+    {
+     "code": "EwA-05",
+     "scores": [
+      70,
+      64,
+      63
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "problem": "Delegates register but do not come",
+     "action": "Confirm by phone two days before",
+     "output": "80% attendance",
+     "owner": "EwA CX",
+     "due": "14 February",
+     "finished": true,
+     "effect": "Attendance went from 58% to 79%"
+    },
+    {
+     "problem": "Warm leads never reach oGV",
+     "action": "Send oGV the list within 2 days of each event",
+     "output": "3 lists sent",
+     "owner": "EwA CX",
+     "due": "14 March",
+     "finished": false,
+     "effect": "Only 1 of 3 lists was sent"
+    },
+    {
+     "problem": "Two handover lists are still missing",
+     "action": "Add the handover to the event checklist",
+     "output": "3 lists sent within 2 days",
+     "owner": "EwA CX",
+     "due": "14 April"
+    }
+   ]
+  },
+  {
+   "name": "ER",
+   "size": 14,
+   "kpi": {
+    "label": "Partner meetings",
+    "target": 12,
+    "values": [
+     10,
+     12,
+     13
+    ]
+   },
+   "missing": [
+    {},
+    {},
+    {}
+   ],
+   "members": [
+    {
+     "code": "ER-06",
+     "scores": [
+      75,
+      78,
+      74
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "problem": "Meetings end without a next step",
+     "action": "Send minutes with one next step the same day",
+     "output": "10 minutes sent",
+     "owner": "ER Community",
+     "due": "14 February",
+     "finished": true,
+     "effect": "4 meetings led to a project"
+    },
+    {
+     "problem": "Campuses keep asking how credits convert",
+     "action": "Answer it once on a single page",
+     "output": "1 page approved by EB",
+     "owner": "ER University",
+     "due": "14 March",
+     "finished": true,
+     "effect": "Follow-up meetings went from 2 to 5"
+    },
+    {
+     "problem": "One person holds every campus contact",
+     "action": "Move the contacts into the ER tracker",
+     "output": "20 contacts moved",
+     "owner": "ER University",
+     "due": "14 April"
+    }
+   ]
+  },
+  {
+   "name": "BD",
+   "size": 10,
+   "kpi": {
+    "label": "Revenue in million IDR",
+    "target": 5,
+    "values": [
+     2,
+     3.5,
+     3
+    ]
+   },
+   "missing": [
+    {},
+    {
+     "PDP": 3
+    },
+    {
+     "PGS": 3,
+     "Monthly Report": 1
+    }
+   ],
+   "members": [
+    {
+     "code": "BD-02",
+     "scores": [
+      66,
+      60,
+      52
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "problem": "Proposals go out without a contact name",
+     "action": "Find a name before sending",
+     "output": "15 proposals with a name",
+     "owner": "BD EGSS",
+     "due": "14 February",
+     "finished": false,
+     "effect": "Only 6 of 15 had a name"
+    },
+    {
+     "problem": "Companies do not know who should answer",
+     "action": "Ask ER for two alumni contacts a week",
+     "output": "8 contacts used",
+     "owner": "BD EGSS",
+     "due": "14 March",
+     "finished": true,
+     "effect": "Replies went from 2 to 7"
+    },
+    {
+     "problem": "Follow-up stops after the first email",
+     "action": "Call three days after every email",
+     "output": "12 calls made",
+     "owner": "BD SFSS",
+     "due": "14 April"
+    }
+   ]
+  },
+  {
+   "name": "FGL",
+   "size": 8,
+   "kpi": {
+    "label": "LoAs cleared in 3 days (%)",
+    "target": 90,
+    "values": [
+     60,
+     74,
+     88
+    ]
+   },
+   "missing": [
+    {},
+    {},
+    {}
+   ],
+   "members": [
+    {
+     "code": "FGL-01",
+     "scores": [
+      82,
+      85,
+      84
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "problem": "LoA drafts come back with empty fields",
+     "action": "Add a checklist to the LoA request",
+     "output": "Fewer than 3 drafts returned",
+     "owner": "FGL Legal",
+     "due": "14 February",
+     "finished": true,
+     "effect": "Cleared in time went from 60% to 74%"
+    },
+    {
+     "problem": "Every review waits for one person",
+     "action": "Let two members do the first check",
+     "output": "First checks done in 1 day",
+     "owner": "FGL Legal",
+     "due": "14 March",
+     "finished": true,
+     "effect": "Cleared in time went from 74% to 88%"
+    },
+    {
+     "problem": "Audit files sit in personal folders",
+     "action": "Move them to the shared drive",
+     "output": "All first-quarter files moved",
+     "owner": "FGL Audit",
+     "due": "14 April"
+    }
+   ]
+  },
+  {
+   "name": "TIM",
+   "size": 10,
+   "kpi": {
+    "label": "Complete HR Tools (%)",
+    "target": 100,
+    "values": [
+     78,
+     89,
+     84
+    ]
+   },
+   "missing": [
+    {},
+    {
+     "PGS": 1
+    },
+    {
+     "MX Standard": 1
+    }
+   ],
+   "members": [
+    {
+     "code": "TIM-04",
+     "scores": [
+      63,
+      60,
+      74
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "problem": "PDP notes are empty in four departments",
+     "action": "Check the notes one week before submission",
+     "output": "No empty notes",
+     "owner": "TIM TA/IM",
+     "due": "14 February",
+     "finished": true,
+     "effect": "Complete tools went from 78% to 89%"
+    },
+    {
+     "problem": "Departments submit on the last day",
+     "action": "Send the missing list on the 20th",
+     "output": "7 departments ready by the 28th",
+     "owner": "TIM TA/IM",
+     "due": "14 March",
+     "finished": false,
+     "effect": "Only 5 departments were ready"
+    },
+    {
+     "problem": "Departments see the gaps too late",
+     "action": "Show the missing entries on this board every day",
+     "output": "8 departments ready by the 28th",
+     "owner": "TIM TA/IM",
+     "due": "14 April"
+    }
+   ]
+  }
+ ]
+}
