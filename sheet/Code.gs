@@ -1,4 +1,8 @@
-// Receives one row per member from the learning site and keeps the latest version of it.
+/**
+ * Receives one row per member from the learning site and keeps the latest version of it.
+ * The next line limits the script to this spreadsheet.
+ * @OnlyCurrentDoc
+ */
 const TAB = 'Progress';
 const COLUMNS = [
   'id', 'name', 'department', 'module', 'status', 'started', 'finished', 'questions', 'answered',
