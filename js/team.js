@@ -67,7 +67,10 @@ function add(texts) {
 }
 
 document.querySelector('.drop input').addEventListener('change', async (event) => {
-  if (isSample) rows = [];
+  if (isSample) {
+    rows = [];
+    report.hidden = true;
+  }
   isSample = false;
   add(await Promise.all(Array.from(event.target.files, (file) => file.text())));
   event.target.value = '';
